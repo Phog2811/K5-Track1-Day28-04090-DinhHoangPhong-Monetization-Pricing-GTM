@@ -115,11 +115,14 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: một phiên Claude mới, không có ngữ cảnh bài (chỉ được đưa đúng nội dung ONE-PAGER, không mở file nào), đọc lạnh ngày 15/12/2026. Đây là người đọc AI, chưa phải người thật; nếu có bạn cùng lớp đọc thêm sẽ ghi bổ sung vào bảng dưới
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có (trả lời đúng cả 3 câu, hỏi lại đúng 3 câu bên dưới)
+- Người đọc: hai phiên Claude mới (subagent), không có ngữ cảnh bài, chỉ được đưa đúng nội dung ONE-PAGER và không mở file nào, đọc lạnh ngày 15/12/2026: lần 1 đọc bản đầu, lần 2 đọc bản đã sửa và cắt dưới 450 chữ. Đây là người đọc AI, chưa phải người thật
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có (cả hai lần đều trả lời đúng 3 câu, mỗi lần hỏi lại 3 câu; 3 dòng đầu của bảng là lần 1, 3 dòng sau là lần 2)
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
 | "Chi phí thật 25 triệu" là của kênh đối tác hay đi bán? Ngân sách CAC gấp 4,1 lần nghe khỏe, sao lại gọi là vùng chết? Vùng chết là gì? | Ghi rõ 25 triệu là chi phí đi bán một trung tâm, 102,8 triệu là lãi gộp 12 tháng; thêm định nghĩa vùng chết và câu "4,1 lần chỉ đúng nếu khách ở đủ 12 tháng, chưa có dữ liệu" |
 | Biên sau chia 55,9% và biên 69,1% dùng mẫu số khác nhau? Sàn 5.462đ, ngưỡng 54% từ đâu ra? | Ghi "biên trên doanh thu còn lại sau chia 30%"; thêm "(3 × chi phí)" cạnh giá sàn và "(dưới mức này biên < 60%)" cạnh ngưỡng |
 | So 12,39 triệu với 18 triệu có đúng không, khi 30% số cuộc vẫn cần người? 324 triệu dùng tỷ lệ chuyển đổi nào? | Ghi rõ 900 ca chuyển người do tư vấn viên ca ngày trả lời sáng hôm sau nên không cần ca tối; ghi công thức 324 triệu (180 × 30% × 6 triệu) |
+| (Lần 2) Ngân sách CAC 102,8 triệu là mỗi trung tâm hay cả 30? Nó dùng biên trước khi chia đối tác, sao lại đem so cho kênh đối tác? | Ghi "102,8 triệu mỗi trung tâm (phép thử đi bán)": con số này chỉ để kiểm kênh đi bán so với 25 triệu, đúng công thức của đề; kênh đối tác không tốn CAC ứng trước và biên sau chia 55,9% ghi riêng |
+| (Lần 2) Trần "70% lương ca tối" ra 6.000đ một hội thoại bằng cách nào? | Ghi phép tính ngay cạnh: "70% lương ca tối ÷ 2.100 cuộc" |
+| (Lần 2) Báo cáo tháng ghi "2.100 tin nhắn" trong khi đơn vị là hội thoại? | Sửa thành "2.100 hội thoại thay người" cho khớp đơn vị tính tiền |
