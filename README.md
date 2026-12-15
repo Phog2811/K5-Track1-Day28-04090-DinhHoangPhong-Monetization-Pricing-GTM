@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Đinh Hoàng Phong
+- Mã học viên: 2A202604090
+- Lớp: AI20K Cohort 5 (L3-4) · Track 1 · AI Business & Product
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets (làm bằng Excel, file `ngay-28/3-cost-price.xlsx`)
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Giám đốc trung tâm tiếng Anh trả từ quỹ lương ca tối, 5.900đ cho mỗi hội thoại trợ lý tự trả lời xong không chuyển người, khoảng 12,39 triệu/tháng so với 18 triệu lương 2 tư vấn viên.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có, chi phí đủ 4 lớp chia cho job hoàn thành là 1.821đ, biên lãi gộp 69,1%, và mô hình chỉ gãy khi containment dưới 54% (eval hiện tại 70%).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Qua EduManager (1.200 trung tâm, ngân sách CAC 102,8 triệu gấp 4,1 lần 25 triệu đi bán nhưng doanh thu 476,5 USD/tháng nằm trong vùng chết), và họ tin vì trợ lý chỉ trả lời từ bảng học phí trung tâm duyệt, tin nhắn vẫn nằm trong Zalo OA của họ, kèm eval 70% và báo cáo tháng bằng tiền.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,11 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: một phiên Claude mới, không có ngữ cảnh bài (chỉ được đưa đúng nội dung ONE-PAGER, không mở file nào), đọc lạnh ngày 15/12/2026. Đây là người đọc AI, chưa phải người thật; nếu có bạn cùng lớp đọc thêm sẽ ghi bổ sung vào bảng dưới
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có (trả lời đúng cả 3 câu, hỏi lại đúng 3 câu bên dưới)
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| "Chi phí thật 25 triệu" là của kênh đối tác hay đi bán? Ngân sách CAC gấp 4,1 lần nghe khỏe, sao lại gọi là vùng chết? Vùng chết là gì? | Ghi rõ 25 triệu là chi phí đi bán một trung tâm, 102,8 triệu là lãi gộp 12 tháng; thêm định nghĩa vùng chết và câu "4,1 lần chỉ đúng nếu khách ở đủ 12 tháng, chưa có dữ liệu" |
+| Biên sau chia 55,9% và biên 69,1% dùng mẫu số khác nhau? Sàn 5.462đ, ngưỡng 54% từ đâu ra? | Ghi "biên trên doanh thu còn lại sau chia 30%"; thêm "(3 × chi phí)" cạnh giá sàn và "(dưới mức này biên < 60%)" cạnh ngưỡng |
+| So 12,39 triệu với 18 triệu có đúng không, khi 30% số cuộc vẫn cần người? 324 triệu dùng tỷ lệ chuyển đổi nào? | Ghi rõ 900 ca chuyển người do tư vấn viên ca ngày trả lời sáng hôm sau nên không cần ca tối; ghi công thức 324 triệu (180 × 30% × 6 triệu) |
